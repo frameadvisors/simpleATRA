@@ -1,8 +1,0 @@
-
-git clone https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard
-
-git clone https://huggingface.co/datasets/open-llm-leaderboard/requests
-
-git clone https://huggingface.co/datasets/open-llm-leaderboard/results
-
-

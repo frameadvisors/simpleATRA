@@ -4,7 +4,7 @@ from apscheduler.schedulers.background import BackgroundScheduler
 from huggingface_hub import snapshot_download
 from gradio_space_ci import configure_space_ci # FOR CI
 
-from src.display.about import (
+from ..display.about import (
     CITATION_BUTTON_LABEL,
     CITATION_BUTTON_TEXT,
     EVALUATION_QUEUE_TEXT,
@@ -13,8 +13,8 @@ from src.display.about import (
     FAQ_TEXT,
     TITLE,
 )
-from src.display.css_html_js import custom_css
-from src.display.utils import (
+from ..display.css_html_js import custom_css
+from ..display.utils import (
     BENCHMARK_COLS,
     COLS,
     EVAL_COLS,
@@ -27,11 +27,11 @@ from src.display.utils import (
     WeightType,
     Precision
 )
-from src.envs import API, EVAL_REQUESTS_PATH, EVAL_RESULTS_PATH, H4_TOKEN, IS_PUBLIC, QUEUE_REPO, REPO_ID, RESULTS_REPO
-from src.populate import get_evaluation_queue_df, get_leaderboard_df
-from src.submission.submit import add_new_eval
-from src.tools.collections import update_collections
-from src.tools.plots import (
+from ..envs import API, EVAL_REQUESTS_PATH, EVAL_RESULTS_PATH, H4_TOKEN, IS_PUBLIC, QUEUE_REPO, REPO_ID, RESULTS_REPO
+from ..populate import get_evaluation_queue_df, get_leaderboard_df
+from ..submission.submit import add_new_eval
+from ..tools.collections import update_collections
+from ..tools.plots import (
     create_metric_plot_obj,
     create_plot_df,
     create_scores_df,
